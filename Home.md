@@ -1,3 +1,5 @@
+![](https://i.imgur.com/hpg3Ceo.jpeg)
+
 Sunfall Global Illumination brings one of the best screen space global illumination techniques to your Unity3D project, with just a click! 
 
 ### About the wiki
