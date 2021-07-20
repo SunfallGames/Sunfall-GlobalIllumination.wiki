@@ -18,7 +18,7 @@ Publisher Page: [Link](https://assetstore.unity.com/publishers/53387)
 * [4. Compatibility](https://github.com/SunfallGames/Sunfall-GlobalIllumination/wiki/4.-Compatibility)
 * [5. Getting Started](https://github.com/SunfallGames/Sunfall-GlobalIllumination/wiki/5.-Getting-Started)
 * [6. Settings Explained](https://github.com/SunfallGames/Sunfall-GlobalIllumination/wiki/6.-Settings-Explained)
-* [7. SSAA and VR](https://github.com/SunfallGames/Sunfall-GlobalIllumination/wiki/7.-Global-Illumination-and-VR)
+* [7. Global Illumination and VR](https://github.com/SunfallGames/Sunfall-GlobalIllumination/wiki/7.-Global-Illumination-and-VR)
 * [8. Scripting API & Working with Custom Quality Profiles](https://github.com/SunfallGames/Sunfall-GlobalIllumination/wiki/8.-Scripting-API-&-working-with-Custom-Quality-Profiles)
 * [Contact](https://github.com/SunfallGames/Sunfall-GlobalIllumination/wiki/9.-Contact)
 
