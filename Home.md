@@ -3,7 +3,7 @@
 Sunfall Global Illumination brings one of the best screen space global illumination techniques to your Unity3D project, with just a click! 
 
 ### About the wiki
-Welcome to the official Sunfall Global Illumination wiki! This wiki aims to document all the features and API of the Sunfall GI Unity asset available on Asset Store
+Welcome to the official Sunfall Global Illumination wiki! This wiki aims to document all the features and API of the Sunfall GI Asset available on Unity's Asset Store!
 
 ### Asset store links
 
